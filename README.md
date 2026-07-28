@@ -301,7 +301,7 @@ PlantNetX supports research in:
 Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/PlantNetX.git
+git clone https://github.com/Mohsin-OU/PlantNetX.git
 ```
 
 Move into the project directory
